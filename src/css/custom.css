@@ -1,0 +1,22 @@
+/* Site colors. Change these to restyle the whole site. */
+
+:root {
+  --ifm-color-primary: #2e6f6a;
+  --ifm-color-primary-dark: #29645f;
+  --ifm-color-primary-darker: #275e5a;
+  --ifm-color-primary-darkest: #204e4a;
+  --ifm-color-primary-light: #337a75;
+  --ifm-color-primary-lighter: #35807a;
+  --ifm-color-primary-lightest: #3c908a;
+  --ifm-code-font-size: 95%;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #5fb8b0;
+  --ifm-color-primary-dark: #4caea6;
+  --ifm-color-primary-darker: #47a59d;
+  --ifm-color-primary-darkest: #3a8881;
+  --ifm-color-primary-light: #72c1ba;
+  --ifm-color-primary-lighter: #7bc6bf;
+  --ifm-color-primary-lightest: #97d2cd;
+}

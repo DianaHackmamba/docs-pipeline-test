@@ -1,0 +1,19 @@
+# Fill in the three blanks marked ___
+# Use spell-check.yml as your model.
+
+name: ___ # Blank 1: a name for this workflow
+
+on:
+  ___ # Blank 2: run on every pull request
+
+jobs:
+  style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check style with Vale
+        uses: ___ # Blank 3: the Vale action, from vale-instructions.md
+        with:
+          files: docs
+          filter_mode: nofilter
+          fail_on_error: true

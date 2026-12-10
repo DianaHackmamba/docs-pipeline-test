@@ -1,0 +1,17 @@
+name: Check links
+
+on:
+  pull_request:
+  schedule:
+    - cron: "0 15 * * 1" # Every Monday at 15:00 UTC
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check links with Lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress './docs/**/*.md'
+          fail: true
